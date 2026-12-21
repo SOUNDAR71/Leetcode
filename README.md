@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/SOUNDAR71/Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0049-group-anagrams](https://github.com/SOUNDAR71/Leetcode/tree/master/0049-group-anagrams) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/SOUNDAR71/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0217-contains-duplicate](https://github.com/SOUNDAR71/Leetcode/tree/master/0217-contains-duplicate) |
 | [0832-flipping-an-image](https://github.com/SOUNDAR71/Leetcode/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/SOUNDAR71/Leetcode/tree/master/0867-transpose-matrix) |
 | [1089-duplicate-zeros](https://github.com/SOUNDAR71/Leetcode/tree/master/1089-duplicate-zeros) |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/SOUNDAR71/Leetcode/tree/master/0001-two-sum) |
 | [0012-integer-to-roman](https://github.com/SOUNDAR71/Leetcode/tree/master/0012-integer-to-roman) |
 | [0049-group-anagrams](https://github.com/SOUNDAR71/Leetcode/tree/master/0049-group-anagrams) |
+| [0217-contains-duplicate](https://github.com/SOUNDAR71/Leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/SOUNDAR71/Leetcode/tree/master/0242-valid-anagram) |
 | [2418-sort-the-people](https://github.com/SOUNDAR71/Leetcode/tree/master/2418-sort-the-people) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/SOUNDAR71/Leetcode/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
@@ -68,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/SOUNDAR71/Leetcode/tree/master/0049-group-anagrams) |
+| [0217-contains-duplicate](https://github.com/SOUNDAR71/Leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/SOUNDAR71/Leetcode/tree/master/0242-valid-anagram) |
 | [2418-sort-the-people](https://github.com/SOUNDAR71/Leetcode/tree/master/2418-sort-the-people) |
 | [3010-divide-an-array-into-subarrays-with-minimum-cost-i](https://github.com/SOUNDAR71/Leetcode/tree/master/3010-divide-an-array-into-subarrays-with-minimum-cost-i) |
